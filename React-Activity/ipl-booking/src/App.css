@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+header {
+  background: #0b2357;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+main {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+section {
+  margin-bottom: 35px;
+}
+
+h2 {
+  color: #0b2357;
+  margin-bottom: 20px;
+}
+
+.match-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.match-card {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.match-card h3 {
+  color: #1759a6;
+  margin-bottom: 15px;
+}
+
+.match-card p {
+  margin-bottom: 12px;
+}
+
+button {
+  background: #1759a6;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #0b2357;
+}
+
+.booking-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.booking-section input,
+.booking-section select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.message {
+  margin-top: 15px;
+  color: #1759a6;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  main {
+    width: 94%;
+  }
+
+  header {
+    padding: 22px;
+  }
+}
